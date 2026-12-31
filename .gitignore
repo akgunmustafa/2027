@@ -1,0 +1,16 @@
+# macOS junk
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Static site build output
+site/dist/
+
+# Local scratch / env
+.env
+*.local
